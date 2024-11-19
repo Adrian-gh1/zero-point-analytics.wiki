@@ -16,14 +16,6 @@
   - Company updated price
   - Company information
 
-## Buy/Sell Functionality
-- On the **right-hand side** of the **Stock Detail Page**, include a **callout box** with the following:
-  - Display the stock ticker name
-  - **Input fields** for the number of integer shares the user would like to buy or sell
-  - **Two buttons**: one for **Buy** and one for **Sell**
-  - If the user's portfolio doesn't contain any shares of the stock, **disable** the "Sell" button.
-  - Include a button at the bottom of the callout box to **Add to Watchlist**.
-
 ## Navigation Bar
 - Keep the **navigation bar** visible on all pages.
 - If a stock is available, clicking it should direct the user to the **Stock Detail Page**.
