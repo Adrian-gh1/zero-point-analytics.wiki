@@ -33,5 +33,8 @@
   - Business Category
   - Business Tags
 
+## User Profile Page
+- In the center of the page, display the user's information
+
 ## Navigation Bar
 - Keep the **Navigation Bar** visible on all pages.
