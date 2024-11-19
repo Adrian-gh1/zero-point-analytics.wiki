@@ -4,13 +4,13 @@
 - **Landing Page** - Users can **Log In** or **Sign Up**.
 - **Landing Page After Log In** - Users see personalized options.
 
-## Business Profile/Dashboard
-- Users should be able to **view** their Business Profile.
-- Users should be able to **create** a new Business Profile.
-- Users should be able to **update** their Business Profile.
-- Users should be able to **delete** their Business Profile.
+## Business Profile Page
+- Users should be able to **view** their Business Connections for Services and Requests; and their pending Connections.
+- Users should be able to **create** a new Business Services or Request.
+- Users should be able to **update** their Business Services or Request.
+- Users should be able to **delete** their Business Services or Request.
 
-## Business Portfolio
+## Portfolio Page
 - Users should be able to **view details** of selected stocks.
 - Users should be able to **purchase stocks** and add them to their portfolio.
 - Users should be able to **update** the amount of stocks they want to purchase.
