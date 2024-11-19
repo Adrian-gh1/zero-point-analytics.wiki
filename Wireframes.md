@@ -1,1 +1,5 @@
+![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/landingPage.png)
 ![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/businessDetails.png)
+![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/portfolioPage.png)
+![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/businessProfile.png)
+![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/userProfile.png)
