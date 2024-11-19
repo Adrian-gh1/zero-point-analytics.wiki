@@ -19,7 +19,8 @@
   - Business Category
   - Service Type
   - Service Tags
-  -
+
+- The current user's Business Profile Card will be in the left side and in the center will be a scroll down version (maybe with pagination) of all the businesses that were filtered
 
 ## Business Profile Page
 - On the **Business Profile Page**, display the following:
