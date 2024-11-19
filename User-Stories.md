@@ -20,7 +20,7 @@
   - Service Type
   - Service Tags
 
-- The current user's Business Profile Card will be in the left side and in the center will be a scroll down version (maybe with pagination) of all the businesses that were filtered
+- The current user's Business Profile Card will be in the left side and in the center will be a scroll down section (possibly with pagination) of all the businesses that were filtered and open to making a business connection.
 
 ## Business Profile Page
 - On the **Business Profile Page** the information will be kept in the center, display the following:
