@@ -23,7 +23,7 @@
 - The current user's Business Profile Card will be in the left side and in the center will be a scroll down section (possibly with pagination) of all the businesses that were filtered and open to making a business connection.
 
 ## Portfolio Page
-- On the **Portfolio Page** the current user's business profile will be compared side by side with the business 
+- On the **Portfolio Page** the current user's business profile will be compared side by side with the business that was selected from the Landing Page.
 
 ## Business Profile Page
 - On the **Business Profile Page** the information will be kept in the center, display the following:
