@@ -8,9 +8,6 @@
 - In the **right upper corner** of the navigation bar, add a **profile button** containing a link to view the user's portfolio. Refer to the **Portfolio Page** tab.
 - A portfolio is automatically created for a user when they register an account.
 
-## Portfolio Page Features
-- On the **Portfolio Page**, provide a button to **add funds** to the user's portfolio (to be confirmed).
-
 ## Stock Search & Stock Detail Page
 - When a user searches for a stock using the **Search Bar** on the top of the page or clicks on a stock from their watchlist, navigate to the **Stock Detail Page**.
 - On the **Stock Detail Page**, display the following:
