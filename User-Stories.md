@@ -2,6 +2,7 @@
 
 ## Login / Sign Up
 - Implement a login/sign-up form for user authentication.
+- Users can continue to **Landing Page** as guest with a text-link **Continue as Guest**
 
 ## User Profile Button
 - In the **right upper corner** of the navigation bar, add a **Profile Button** containing a links that display the following:
@@ -11,6 +12,9 @@
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to their **Business Profile Page**.
 - Possibly add a live search feature that shows a drop down menu while typing of current text.
+
+## Landing Page
+- Users and Guests will see the **Navigation Bar** at the top, a filter 
 
 ## Business Profile Page
 - On the **Business Profile Page**, display the following:
