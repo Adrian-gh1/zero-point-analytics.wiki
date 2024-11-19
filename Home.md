@@ -1,7 +1,7 @@
 Welcome to the zero-point-analytics wiki!
 
-- [User Stories](Installation)
-- [Feature List](Usage)
-- [Database Schema](API)
-- [Wireframes](Contributing)
+- [User Stories](User Stories)
+- [Feature List](Feature List)
+- [Database Schema](Database Schema)
+- [Wireframes](Wireframes)
 [FAQ](FAQ)
