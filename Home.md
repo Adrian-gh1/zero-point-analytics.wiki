@@ -4,6 +4,8 @@ Welcome to the zero-point-analytics wiki!
 
 \- [Feature List](Feature-List)
 
+\- [API Endpoint](api_endpoints)
+
 \- [Database Schema](Database-Schema)
 
 \- [Wireframes](Wireframes)
