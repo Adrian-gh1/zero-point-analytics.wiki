@@ -8,13 +8,15 @@
 - In the **right upper corner** of the navigation bar, add a **profile button** containing a link to view the user's portfolio. Refer to the **Portfolio Page** tab.
 - A portfolio is automatically created for a user when they register an account.
 
-## Stock Search & Stock Detail Page
-- When a user searches for a stock using the **Search Bar** on the top of the page or clicks on a stock from their watchlist, navigate to the **Stock Detail Page**.
-- On the **Stock Detail Page**, display the following:
-  - Stock ticker name
-  - Stock name
-  - Company updated price
-  - Company information
+## Business Search
+- When a user searches for a business using the **Search Bar** on the top of the page, navigate to the **Business Profile Page**.
+
+## Business Profile Page
+- On the **Business Profile Page**, display the following:
+  - Business Name
+  - Business Address
+  - Business Contact Information (website, phone number, email address)
+  - Business Description
 
 ## Navigation Bar
 - Keep the **navigation bar** visible on all pages.
