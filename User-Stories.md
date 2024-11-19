@@ -7,7 +7,7 @@
 ## User Profile Button
 - In the **right upper corner** of the navigation bar, add a **Profile Button** containing a links that display the following:
   - User's Profile
-  - Logout
+  - Login/Logout
 
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to their **Business Profile Page**.
