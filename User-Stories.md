@@ -20,4 +20,3 @@
 
 ## Navigation Bar
 - Keep the **navigation bar** visible on all pages.
-- If a stock is available, clicking it should direct the user to the **Stock Detail Page**.
