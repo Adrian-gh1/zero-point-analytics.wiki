@@ -4,7 +4,7 @@
 - Implement a login/sign-up form for user authentication.
 
 ## User Profile Button
-- In the **right upper corner** of the navigation bar, add a **Profile Button** containing a link to display the following:
+- In the **right upper corner** of the navigation bar, add a **Profile Button** containing a links that display the following:
   - User's Profile
   - Logout
 
