@@ -1,1 +1,1 @@
-![wireframes](wireframes/landingPage.png)
+![wireframes](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/wireframes/businessDetails.png)
