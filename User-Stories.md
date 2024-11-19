@@ -19,4 +19,4 @@
   - Business Description
 
 ## Navigation Bar
-- Keep the **navigation bar** visible on all pages.
+- Keep the **Navigation Bar** visible on all pages.
