@@ -1,5 +1,3 @@
-Welcome to the zero-point-analytics wiki!
-
 # User Stories
 
 ## Login / Sign Up
