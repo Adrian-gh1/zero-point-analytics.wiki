@@ -30,8 +30,8 @@
   - Business Contact Information (website, phone number, email address)
   - Business Description
   - Business Industry
-  - Business Category
-  - Business Tags
+  - Business Status
+  - Business Connections Info
 
 ## User Profile Page
 - In the center of the page, display the user's information
