@@ -28,6 +28,9 @@
   - Business Address
   - Business Contact Information (website, phone number, email address)
   - Business Description
+  - Business Industry
+  - Business Category
+  - Business Tags
 
 ## Navigation Bar
 - Keep the **Navigation Bar** visible on all pages.
