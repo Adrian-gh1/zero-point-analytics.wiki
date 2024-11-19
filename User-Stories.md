@@ -4,11 +4,6 @@
 - Implement a login/sign-up form for user authentication.
 - Include a **demo-user login option** for testing and exploring the application without creating a new account.
 
-## Watchlist Functionality
-- On the **Landing Page**, provide a "+" button for each stock to add the stock to the user's watchlist.
-- On the **Landing Page** and **Profile/Portfolio Page**, on the **right-hand side**, for each stock on the watchlist, display a "-" button to remove the stock from the watchlist.
-- On the **left-hand side** of the Landing Page and Profile/Portfolio Page, provide a **search bar** to search for stocks and a list of available stocks, each having a "+" button to add the stock to the watchlist.
-
 ## Profile / Portfolio Button
 - In the **right upper corner** of the navigation bar, add a **profile button** containing a link to view the user's portfolio. Refer to the **Portfolio Page** tab.
 - A portfolio is automatically created for a user when they register an account.
