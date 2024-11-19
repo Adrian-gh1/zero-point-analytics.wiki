@@ -9,6 +9,7 @@
 
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to their **Business Profile Page**.
+- Possibly add a live search feature that shows a drop down menu while typing of current text.
 
 ## Business Profile Page
 - On the **Business Profile Page**, display the following:
