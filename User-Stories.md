@@ -4,7 +4,7 @@
 - Implement a login/sign-up form for user authentication.
 - Include a **demo-user login option** for testing and exploring the application without creating a new account.
 
-## Profile / Portfolio Button
+## Profile Button
 - In the **right upper corner** of the navigation bar, add a **profile button** containing a link to view the user's portfolio. Refer to the **Portfolio Page** tab.
 - A portfolio is automatically created for a user when they register an account.
 
