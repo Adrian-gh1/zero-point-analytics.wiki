@@ -14,7 +14,12 @@
 - Possibly add a live search feature that shows a drop down menu while typing.
 
 ## Landing Page
-- Users and Guests will see the **Navigation Bar** at the top, a filter 
+- Users and Guests will see the **Navigation Bar** at the top, a filter bar/function in the center with the following filters:
+  - Business Industry
+  - Business Category
+  - Service Type
+  - Service Tags
+  -
 
 ## Business Profile Page
 - On the **Business Profile Page**, display the following:
