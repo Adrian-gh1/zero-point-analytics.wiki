@@ -5,7 +5,7 @@
 - Include a **demo-user login option** for testing and exploring the application without creating a new account.
 
 ## Profile Button
-- In the **right upper corner** of the navigation bar, add a **profile button** containing a link to view the user's profile information.
+- In the **right upper corner** of the navigation bar, add a **Profile Button** containing a link to view the user's profile information.
 
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to the **Business Profile Page**.
