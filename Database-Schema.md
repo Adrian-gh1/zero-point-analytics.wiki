@@ -1,1 +1,1 @@
-![db-schema](db-schema/schema.png)
+![db-schema](https://github.com/Adrian-gh1/zero-point-analytics/blob/main/db-schema/schema.png)
