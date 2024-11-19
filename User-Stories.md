@@ -11,7 +11,7 @@
 
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to their **Business Profile Page**.
-- Possibly add a live search feature that shows a drop down menu while typing of current text.
+- Possibly add a live search feature that shows a drop down menu while typing.
 
 ## Landing Page
 - Users and Guests will see the **Navigation Bar** at the top, a filter 
