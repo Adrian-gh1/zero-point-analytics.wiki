@@ -1,1 +1,1 @@
-![wireframes](wireframse/landingPage.png)
+![wireframes](wireframes/landingPage.png)
