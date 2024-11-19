@@ -12,6 +12,7 @@
 
 ## Business Profile Page
 - On the **Business Profile Page**, display the following:
+  - Business Image/Logo
   - Business Name
   - Business Address
   - Business Contact Information (website, phone number, email address)
