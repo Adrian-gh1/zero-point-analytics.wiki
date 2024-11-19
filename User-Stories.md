@@ -4,9 +4,9 @@
 - Implement a login/sign-up form for user authentication.
 
 ## User Profile Button
-- In the **right upper corner** of the navigation bar, add a **Profile Button** containing a link to view:
-  - the user's profile information.
-  - The logout text link
+- In the **right upper corner** of the navigation bar, add a **Profile Button** containing a link to display the following:
+  - User's Profile
+  - Logout
 
 ## Business Search
 - When a user searches for a business using the **Search Bar** on the top of the page, navigate to their **Business Profile Page**.
