@@ -1,6 +1,6 @@
 Welcome to the zero-point-analytics wiki!
 
-- [Installation Guide](Installation)
+- [User Stories](Installation)
 - [Usage Instructions](Usage)
 - [API Reference](API)
 - [Contributing](Contributing)
